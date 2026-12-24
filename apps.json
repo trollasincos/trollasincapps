@@ -28,8 +28,8 @@
     "icon": "https://trollasincos.github.io/trollasincapps/icons/update.png",
     "description": "Update",
     "package": "com.trollasinc.update",
-    "version": "1.7",
-    "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.update/com.trollasinc.update.v1.7.apk"
+    "version": "1.8",
+    "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.update/com.trollasinc.update.v1.8.apk"
   },
     {
     "name": "Magisk",
