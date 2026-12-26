@@ -4,7 +4,7 @@
     "icon": "https://trollasincos.github.io/trollasincapps/icons/store.png",
     "description": "Store",
     "package": "com.trollasinc.store",
-    "version": "3.0",
+    "version": "3.1.1",
     "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.store/com.trollasinc.store.v3.0.apk"
   },
   {
@@ -20,7 +20,7 @@
     "icon": "https://trollasincos.github.io/trollasincapps/icons/os.png",
     "description": "OS",
     "package": "com.trollasinc.os",
-    "version": "1.0",
+    "version": "1.0.1",
     "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.os/com.trollasinc.os.v1.0.apk"
   },
   {
@@ -30,13 +30,5 @@
     "package": "com.trollasinc.update",
     "version": "2.0.1",
     "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.update/com.trollasinc.update.v2.0.1.apk"
-  },
-    {
-    "name": "Magisk",
-    "icon": "https://trollasincos.github.io/trollasincapps/icons/magisk.png",
-    "description":"This is not an officially supported Google product. Magisk is an open-source suite for customizing Android devices running Android 7.0 or higher. Its main features include MagiskSU for root access, Magisk Modules for modifying read-only partitions, MagiskBoot for unpacking and repacking Android boot images, and Zygisk for running code within Android application processes. Official information and downloads are exclusively available on GitHub (https://github.com/topjohnwu/Magisk/releases). Useful resources include the installation guide (https://topjohnwu.github.io/Magisk/install.html), building and development documentation (https://topjohnwu.github.io/Magisk/build.html), Magisk documentation (https://topjohnwu.github.io/Magisk/), and the Zygisk module sample (https://github.com/topjohnwu/zygisk-module-sample). Only bug reports from Debug builds are accepted. Installation issues require uploading both the boot image and installation logs. Magisk issues require boot logcat or dmesg logs, while app crashes require recording and uploading logcat when the crash occurs. Translation contributions can be made by translating the default strings located at app/core/src/main/res/values/strings.xml and placing them in the respective module/src/main/res/values-[lang]/strings.xml directory. Magisk and all its Git submodules are free software distributed under the GNU General Public License v3 or later, without any warranty.",
-    "package": "com.topjohnwu.magisk",
-    "version": "3.7",
-    "download": "https://github.com/topjohnwu/Magisk/releases/download/v30.7/Magisk-v30.7.apk"
   }
 ]
