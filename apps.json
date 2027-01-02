@@ -4,31 +4,31 @@
     "icon": "https://trollasincos.github.io/trollasincapps/icons/store.png",
     "description": "Store",
     "package": "com.trollasinc.store",
-    "version": "3.1.1",
-    "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.store/com.trollasinc.store.v3.1.1.apk"
+    "version": "4.0",
+    "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.store/com.trollasinc.store.v4.0.apk"
   },
   {
     "name": "Info",
     "icon": "https://trollasincos.github.io/trollasincapps/icons/info.png",
     "description": "Info",
     "package": "com.trollasinc.info",
-    "version": "2.2.1",
-    "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.info/com.trollasinc.info.v2.2.1.apk"
+    "version": "3.0",
+    "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.info/com.trollasinc.info.v3.0.apk"
   },
   {
     "name": "OS",
     "icon": "https://trollasincos.github.io/trollasincapps/icons/os.png",
     "description": "OS",
     "package": "com.trollasinc.os",
-    "version": "1.1.1",
-    "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.os/com.trollasinc.os.v1.1.1.apk"
+    "version": "2.0",
+    "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.os/com.trollasinc.os.v2.0.apk"
   },
   {
     "name": "Update",
     "icon": "https://trollasincos.github.io/trollasincapps/icons/update.png",
     "description": "Update",
     "package": "com.trollasinc.update",
-    "version": "2.1",
-    "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.update/com.trollasinc.update.v2.1.apk"
+    "version": "3.0",
+    "download": "https://github.com/trollasincos/trollasincapps/releases/download/com.trollasinc.update/com.trollasinc.update.v3.0.apk"
   }
 ]
